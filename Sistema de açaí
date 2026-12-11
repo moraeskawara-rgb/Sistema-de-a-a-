@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí Delícia - Pedidos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍇 Açaí Delícia</h1>
+    <p>O melhor açaí da cidade!</p>
+</header>
+
+<main>
+    <section class="cardapio">
+        <h2>Nosso Cardápio</h2>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=500"
+                 alt="Açaí">
+            <h3>Açaí Tradicional</h3>
+            <p>300ml - R$ 12,00</p>
+            <button onclick="adicionar('Açaí Tradicional', 12)">
+                Adicionar
+            </button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=500"
+                 alt="Açaí">
+            <h3>Açaí Especial</h3>
+            <p>500ml - R$ 18,00</p>
+            <button onclick="adicionar('Açaí Especial', 18)">
+                Adicionar
+            </button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=500"
+                 alt="Açaí">
+            <h3>Açaí Premium</h3>
+            <p>700ml - R$ 25,00</p>
+            <button onclick="adicionar('Açaí Premium', 25)">
+                Adicionar
+            </button>
+        </div>
+    </section>
+
+    <section class="carrinho">
+        <h2>🛒 Meu Pedido</h2>
+
+        <div id="lista-carrinho">
+            <p>Seu carrinho está vazio.</p>
+        </div>
+
+        <h3 id="total">Total: R$ 0,00</h3>
+
+        <h2>Dados do Cliente</h2>
+
+        <input type="text" id="nome" placeholder="Seu nome">
+
+        <input type="text" id="endereco" placeholder="Seu endereço">
+
+        <textarea id="observacao"
+            placeholder="Observações do pedido"></textarea>
+
+        <button class="finalizar" onclick="finalizarPedido()">
+            Finalizar Pedido
+        </button>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Açaí Delícia - Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
